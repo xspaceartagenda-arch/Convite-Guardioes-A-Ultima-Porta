@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cinzel", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-obsidian: #0A0809;
+  --color-wine-night: #1A080C;
+  --color-wine-surface: #140B0E;
+  --color-crimson-deep: #6E0D15;
+  --color-gold: #D4AF37;
+  --color-gold-bright: #F3D58D;
+  --color-champagne: #F5EFE6;
+  --color-champagne-muted: #C8BBAE;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #0A0809;
+    color: #F5EFE6;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    background-color: #0A0809;
+    color: #F5EFE6;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-ceremonial {
+    font-family: var(--font-display);
+  }
+}
+
+@keyframes portalPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.38), 0 8px 30px -6px rgba(212, 175, 55, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(212, 175, 55, 0), 0 12px 36px -4px rgba(243, 213, 141, 0.55);
+  }
+}
+
+.portal-cta-pulse {
+  animation: portalPulse 3s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .portal-cta-pulse {
+    animation: none;
+  }
+}

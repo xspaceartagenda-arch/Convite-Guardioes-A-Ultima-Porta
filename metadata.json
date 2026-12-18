@@ -1,0 +1,6 @@
+{
+  "name": "Guardiões da Última Porta — Casa de Cura Mãe Maria",
+  "description": "Convite digital interativo do ritual com Ayahuasca Guardiões da Última Porta, último ritual do ano na Casa de Cura Mãe Maria – Centro Ayahuasqueiro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
